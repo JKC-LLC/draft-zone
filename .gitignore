@@ -4,3 +4,8 @@
 
 # LangGraph
 .langgraph_api/
+
+# rules blocking common sensitive files
+.env,
+*.pem,
+secrets.yaml
